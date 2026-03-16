@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Creation</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+
+        header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            background: white;
+            border-bottom: 4px solid green;
+            box-sizing: border-box;
+        }
+
+        .logo { 
+            margin-left: 50px;
+            font-weight: bold; 
+            font-size: 22px; 
+            color: #333; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav {
+            margin-right: 50px;
+        }
+
+        nav a { 
+            margin-left: 20px; 
+            text-decoration: none; 
+            color: #555; 
+            font-weight: bold; 
+            font-size: 16px; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: rgba(255, 255, 255, 0.616);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 700px; 
+            margin: 0;
+            flex-direction: column;
+        }
+
+        .container {
+            width: 450px;
+            padding: 40px; 
+            border-top: 5px solid green; 
+            border-bottom: 5px solid green; 
+            text-align: center;
+            margin: 50px auto;
+            background: white;
+        }
+
+        h1 {
+            color: #333;
+            letter-spacing: 2px;
+            font-weight: 800;
+            font-size: 28px; 
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 5px;
+            font-size: 16px;
+            text-align: left;
+        }
+
+        input {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            width: 100%; 
+            margin-bottom: 20px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        #username { border-left: 6px solid red; }
+
+        #password { border-left: 6px solid yellow; }
+
+        button {
+            width: 100%;
+            padding: 18px;
+            margin-top: 10px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .result {
+            margin-top: 30px;
+            padding: 20px;
+            min-height: 60px;
+        }
+
+        #resultsbox {
+            color: #333;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Intramurals 2025-2026</div>
+    <nav>
+        <a href="index.html">Sign Up</a>
+        <a href="intramschecker.html">Eligibility</a>
+        <a href="nameofplayers.html">Players</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>ACCOUNT CREATION</h1>
+    
+    <label>USERNAME:</label>
+    <input type="text" id="username">
+
+    <label>PASSWORD:</label>
+    <input type="password" id="password">
+
+    <button py-click="checker">CHECK!</button>
+
+    <div class="result">
+        <h3 id="resultsbox"></h3>
+    </div>
+</div>
+
+<script type="py" src="script.py"></script>
+
+</body>
+</html>

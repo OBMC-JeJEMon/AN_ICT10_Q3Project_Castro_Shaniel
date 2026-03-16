@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <title>Intramurals Eligibility Checker!</title>
+<style>
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    background: white;
+    border-bottom: 4px solid green;
+    box-sizing: border-box;
+}
+
+.logo { 
+    margin-left: 50px;
+    font-weight: bold; 
+    font-size: 22px; 
+    color: #333; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+    margin-right: 50px;
+}
+
+nav a { 
+    margin-left: 20px; 
+    text-decoration: none; 
+    color: #555; 
+    font-weight: bold; 
+    font-size: 16px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: rgba(255, 255, 255, 0.616);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 450px;
+    padding: 40px; 
+    border-top: 5px solid green; 
+    border-bottom: 5px solid green; 
+    text-align: center;
+    margin: 50px auto;
+    background: white;
+}
+
+h1 {
+    color: #333;
+    letter-spacing: 2px;
+    font-weight: 800;
+    font-size: 28px; 
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+}
+
+.options {
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 100%; 
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+#register { 
+    border-left: 6px solid red; 
+}
+
+#medicalshibal{ 
+    border-left: 6px solid yellow; 
+} 
+
+#gradelevel{ 
+    border-left: 6px solid green; 
+}
+
+#section{ 
+    border-left: 6px solid blue; 
+} 
+
+button {
+    width: 100%;
+    padding: 18px;
+    margin-top: 10px;
+    background-color:green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    min-height: 60px;
+}
+
+#result {
+    color: #333;
+    font-size: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Intramurals 2025-2026</div>
+    <nav>
+        <a href="index.html">Sign Up</a>
+        <a href="eligibility.html">Eligibility</a>
+        <a href="nameofplayers.html">Players</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>INTRAMURALS ELIGBILITY CHECKER</h1>
+    <div class="options">
+        
+        <label>REGISTERED ONLINE?</label>
+        <select id="register">
+            <option value="yes">YES</option>
+            <option value="no">NO</option>
+        </select>
+
+        <label>MEDICAL CLEARANCE?</label>
+        <select id="medicalshibal">
+            <option value="yes">YES</option>
+            <option value="no">NO</option>
+        </select>
+
+        <label>GRADE LEVEL:</label>
+        <select id="gradelevel">
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+        </select>
+
+        <label>SECTION:</label>
+        <select id="section">
+            <option>Emerald</option>
+            <option>Ruby</option>
+            <option>Luna</option>
+            <option>Amorsolo</option>
+        </select>
+
+        <button py-click="eligibility">CHECK!</button>
+
+    </div>
+    <div class="result">
+        <h3 id="result"></h3>
+    </div>
+</div>
+
+<py-script src="code.py"></py-script>
+
+</body>
+</html>
